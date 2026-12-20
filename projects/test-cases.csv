@@ -1,0 +1,7 @@
+ID,Input days,Expected result,Status
+TC-001,0,Enter a positive whole number.,Pending
+TC-002,1,Request created.,Pending
+TC-003,2,Request created.,Pending
+TC-004,3,Request created.,Pending
+TC-005,4,Insufficient leave balance.,Pending
+TC-006,-1,Enter a positive whole number.,Pending

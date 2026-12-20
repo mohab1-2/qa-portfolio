@@ -1,0 +1,9 @@
+ID,Area,Priority,Expected result,Status
+REG-001,Login,Critical,Valid credentials grant access,Pending
+REG-002,Permissions,Critical,Restricted records are inaccessible to unauthorized roles,Pending
+REG-003,Payroll,Critical,Net pay matches approved calculation,Pending
+REG-004,Leave balance,High,Approved leave reduces balance correctly,Pending
+REG-005,Attendance,High,Attendance entries persist after refresh,Pending
+REG-006,Employee data,High,Edited employee record persists,Pending
+REG-007,Filters,Medium,Results match selected filter,Pending
+REG-008,Export,Medium,Export contains expected records,Pending

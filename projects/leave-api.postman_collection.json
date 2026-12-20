@@ -1,0 +1,84 @@
+{
+  "item": [
+    {
+      "event": [
+        {
+          "script": {
+            "exec": [
+              "pm.test('Expected status', () => pm.response.to.have.status(200));",
+              "pm.test('Response field exists', () => pm.expect(pm.response.json()).to.have.property('accepted'));"
+            ],
+            "type": "text/javascript"
+          },
+          "listen": "test"
+        }
+      ],
+      "name": "Minimum",
+      "request": {
+        "url": "http://127.0.0.1:8765/leave?days=1",
+        "method": "GET"
+      }
+    },
+    {
+      "event": [
+        {
+          "script": {
+            "exec": [
+              "pm.test('Expected status', () => pm.response.to.have.status(200));",
+              "pm.test('Response field exists', () => pm.expect(pm.response.json()).to.have.property('accepted'));"
+            ],
+            "type": "text/javascript"
+          },
+          "listen": "test"
+        }
+      ],
+      "name": "Maximum",
+      "request": {
+        "url": "http://127.0.0.1:8765/leave?days=3",
+        "method": "GET"
+      }
+    },
+    {
+      "event": [
+        {
+          "script": {
+            "exec": [
+              "pm.test('Expected status', () => pm.response.to.have.status(400));",
+              "pm.test('Response field exists', () => pm.expect(pm.response.json()).to.have.property('error'));"
+            ],
+            "type": "text/javascript"
+          },
+          "listen": "test"
+        }
+      ],
+      "name": "Zero",
+      "request": {
+        "url": "http://127.0.0.1:8765/leave?days=0",
+        "method": "GET"
+      }
+    },
+    {
+      "event": [
+        {
+          "script": {
+            "exec": [
+              "pm.test('Expected status', () => pm.response.to.have.status(400));",
+              "pm.test('Response field exists', () => pm.expect(pm.response.json()).to.have.property('error'));"
+            ],
+            "type": "text/javascript"
+          },
+          "listen": "test"
+        }
+      ],
+      "name": "Over balance",
+      "request": {
+        "url": "http://127.0.0.1:8765/leave?days=4",
+        "method": "GET"
+      }
+    }
+  ],
+  "info": {
+    "name": "Leave API Practice",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  }
+}
